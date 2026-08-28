@@ -1,7 +1,7 @@
 ## Hi, I'm @HungryM1NT 👋
 **Machine Learning Researcher | Software Engineer**
 
-### 🔭 About me
+## 🔭 About me
 
 ## 💻 Tech Stack & Tools
 
@@ -40,9 +40,10 @@
 ![uv](https://img.shields.io/badge/uv_Astral-2A2A2A?style=for-the-badge&logo=python&logoColor=white)
 ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-003366?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 
-### ⚡ Fun facts
-
-
+## ⚡ Fun facts
+* ⛏️ Know every recipe in Minecraft
+* 🐈 Consider myself a cat
+* 🎲 Invest in cardboard
 <!--
 
 
