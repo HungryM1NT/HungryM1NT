@@ -2,7 +2,7 @@
 **Machine Learning Researcher | Software Engineer**
 
 ## 🔭 About me
-My name is Ilya, and I am a master’s student. Currently, I work as an engineer in the field of embedded systems and as a teaching assistant at the Department of Mathematical Cybernetics and Information Technologies at the Moscow Technological University of Communications and Informatics. I have studied various areas of information technology and have development experience in each of them. I am looking for a team and a project of my dreams.
+My name is Ilya, and I am a master’s student. Currently, I work as an engineer in the field of embedded systems and as a teaching assistant at the Department of Mathematical Cybernetics and Information Technologies at the Moscow Technical University of Communications and Informatics. I have studied various areas of information technology and have development experience in each of them. I am looking for a team and a project of my dreams.
 
 ## 💻 Tech Stack & Tools
 
